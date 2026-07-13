@@ -43,5 +43,7 @@ public class JobService {
     }
 
     // Add your new method here.
-
+    public List<Job> getBySalaryRange(Double min, Double max) {
+        return repository.findByMinSalaryGreaterThanEqualAndMaxSalaryLessThanEqual(min, max);
+    }
 }
