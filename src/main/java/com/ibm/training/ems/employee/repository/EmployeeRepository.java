@@ -12,12 +12,10 @@ import java.util.List;
  * Spring Data JPA implements this interface for you at runtime — no method
  * bodies needed for standard CRUD (save, findById, findAll, deleteById, etc.).
  *
- * TODO (Lab): Add a finder method `List<Employee> findByDepartmentId(Long departmentId);`
  */
 @Repository
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
-    // Add your custom finder method here.
     List<Employee> findByDepartmentId(Long departmentId);
 
 }
