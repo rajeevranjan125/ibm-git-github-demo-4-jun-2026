@@ -33,5 +33,5 @@ public class Job {
 
     private Long departmentId;
 
-    private Boolean remote; // Indicates if the job is remote-friendly
+    private Boolean remote; 
 }
