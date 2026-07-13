@@ -4,6 +4,8 @@ import com.ibm.training.ems.employee.model.Employee;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
+import java.util.List;
+
 /**
  * Data access layer for Employee — owned by the Repository Engineer on Team Employee.
  *
@@ -16,5 +18,6 @@ import org.springframework.stereotype.Repository;
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
     // Add your custom finder method here.
+    List<Employee> findByDepartmentId(Long departmentId);
 
 }
