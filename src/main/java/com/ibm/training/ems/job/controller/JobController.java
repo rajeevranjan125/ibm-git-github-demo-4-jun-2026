@@ -58,7 +58,7 @@ public ResponseEntity<List<Job>> getJobsBySalaryRange(
         @RequestParam Double min,
         @RequestParam Double max) {
 
-    List<Job> jobs = service.getJobsBySalaryRange(min, max);
+    List<Job> jobs = service.getBySalaryRange(min, max);
     return ResponseEntity.ok(jobs);
 }
 }
