@@ -7,6 +7,8 @@ import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
+import java.util.List;
+
 /**
  * Data access layer for Job — owned by the Repository Engineer on Team Job.
  *
@@ -19,6 +21,6 @@ import org.springframework.stereotype.Repository;
 public interface JobRepository extends JpaRepository<Job, Long> {
 
     // Add your custom finder method here.
-     List<Job> findByDepartmentId(Long departmentId);
+    List<Job> findByMinSalaryGreaterThanEqualAndMaxSalaryLessThanEqual(Double min, Double max);
 
 }
