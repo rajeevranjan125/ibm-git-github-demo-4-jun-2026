@@ -53,6 +53,8 @@ public class DepartmentController {
         service.delete(id);
     }
 
-    // Add your new endpoint here.
-
+    @GetMapping("/count")
+    public long getDepartmentCount() {
+        return service.getTotalDepartments();
+    }
 }
