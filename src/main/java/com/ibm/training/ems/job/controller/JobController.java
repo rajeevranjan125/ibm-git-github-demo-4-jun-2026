@@ -53,6 +53,12 @@ public class JobController {
         service.delete(id);
     }
 
-    // Add your new endpoint here.
+   @GetMapping("/salary-range")
+public ResponseEntity<List<Job>> getJobsBySalaryRange(
+        @RequestParam Double min,
+        @RequestParam Double max) {
 
+    List<Job> jobs = service.getBySalaryRange(min, max);
+    return ResponseEntity.ok(jobs);
+}
 }

@@ -32,4 +32,6 @@ public class Job {
     private Double maxSalary;
 
     private Long departmentId;
+
+    private Boolean remote; 
 }
