@@ -1,6 +1,9 @@
 package com.ibm.training.ems.job.repository;
 
 import com.ibm.training.ems.job.model.Job;
+
+import java.util.List;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
