@@ -22,5 +22,6 @@ public interface JobRepository extends JpaRepository<Job, Long> {
 
     // Add your custom finder method here.
     List<Job> findByMinSalaryGreaterThanEqualAndMaxSalaryLessThanEqual(Double min, Double max);
+    List<Job> findByDepartmentId(Long departmentId);
 
 }
