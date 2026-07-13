@@ -9,11 +9,6 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-/**
- * REST endpoints for Project — owned by the Controller Engineer on Team Project.
- *
- * TODO (Lab): Add a new endpoint `GET /api/projects/active` that calls your new service method.
- */
 @RestController
 @RequestMapping("/api/projects")
 public class ProjectController {
@@ -27,6 +22,11 @@ public class ProjectController {
     @GetMapping
     public List<Project> getAll() {
         return service.getAll();
+    }
+
+    @GetMapping("/active")
+    public List<Project> getActiveProjects() {
+        return service.getActiveProjects();
     }
 
     @GetMapping("/{id}")
@@ -43,7 +43,10 @@ public class ProjectController {
     }
 
     @PutMapping("/{id}")
-    public Project update(@PathVariable Long id, @Valid @RequestBody Project item) {
+    public Project update(
+            @PathVariable Long id,
+            @Valid @RequestBody Project item) {
+
         return service.update(id, item);
     }
 
@@ -52,7 +55,4 @@ public class ProjectController {
     public void delete(@PathVariable Long id) {
         service.delete(id);
     }
-
-    // Add your new endpoint here.
-
 }

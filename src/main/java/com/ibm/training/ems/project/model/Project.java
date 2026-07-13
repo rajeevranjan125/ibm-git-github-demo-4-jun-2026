@@ -33,4 +33,7 @@ public class Project {
     private Double budget;
 
     private Long departmentId;
+
+    @NotBlank(message = "status is required")
+    private String status;
 }
