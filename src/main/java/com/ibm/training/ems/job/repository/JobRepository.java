@@ -1,6 +1,9 @@
 package com.ibm.training.ems.job.repository;
 
 import com.ibm.training.ems.job.model.Job;
+
+import java.util.List;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
@@ -16,5 +19,6 @@ import org.springframework.stereotype.Repository;
 public interface JobRepository extends JpaRepository<Job, Long> {
 
     // Add your custom finder method here.
+     List<Job> findByDepartmentId(Long departmentId);
 
 }
